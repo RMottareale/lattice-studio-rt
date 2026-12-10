@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file, and cite the related article listed in the references."
+type: software
+title: "Lattice Studio RT"
+abstract: "Lattice radiotherapy vertex placement and directional VPDR analysis: FCC lattice of high-dose spheres inside the gross tumour volume with DICOM RTSTRUCT export, and directional valley-to-peak dose ratio from the plan dose."
+authors:
+  - family-names: "Mottareale"
+    given-names: "Rocco"
+    orcid: "https://orcid.org/0009-0003-0793-0470"
+version: "1.0.0"
+date-released: "2026-12-10"
+url: "https://latticestudiort.org"
+doi: "10.5281/zenodo.25048476"
+license-url: "https://polyformproject.org/licenses/strict/1.0.0"
+keywords:
+  - "lattice radiotherapy"
+  - "spatially fractionated radiotherapy"
+  - "VPDR"
+  - "DICOM RTSTRUCT"
+references:
+  - type: article
+    title: "Dosimetric feasibility of lattice radiotherapy for bulky tumors: a paired VMAT vs. helical tomotherapy comparison – the STRYKE trial"
+    authors:
+      - family-names: "Mottareale"
+        given-names: "R."
+      - family-names: "Serra"
+        given-names: "M."
+      - family-names: "Pezzulla"
+        given-names: "D."
+      - name: "et al."
+    journal: "Frontiers in Oncology"
+    volume: 16
+    start: "1986573"
+    year: 2026
+    doi: "10.3389/fonc.2026.1986573"
