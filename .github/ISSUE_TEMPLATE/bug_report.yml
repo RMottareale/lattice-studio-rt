@@ -1,0 +1,65 @@
+name: Problem report
+description: Report a problem or an unexpected result in Lattice Studio RT.
+title: "[Problem]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never attach patient DICOM files or any patient data**, not even anonymised. Attach only screenshots without identifying information (no names, IDs or dates), or reproduce the problem with the synthetic phantoms in `phantoms.zip`.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Shown in the footer of the page (for example "Lattice Studio RT v1.0.0").
+      placeholder: v1.0.0
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and operating system
+      placeholder: "Chrome 140 on Windows 11"
+    validations:
+      required: true
+  - type: dropdown
+    id: page
+    attributes:
+      label: Page
+      options:
+        - Page 1 – Lattice
+        - Page 2 – VPDR
+        - Start page (index.html) or manual
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What you did, step by step, with the parameters used. If possible, use a synthetic phantom and name it.
+      placeholder: |
+        1. Open Page 1
+        2. Load phantom b_ellipsoid_oar_HFS
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: What happened instead, with any message shown on the page. Screenshots only if they contain no patient information.
+    validations:
+      required: true
+  - type: checkboxes
+    id: no-patient-data
+    attributes:
+      label: Patient data
+      options:
+        - label: This report contains no patient data, no patient DICOM files and no identifying information.
+          required: true
