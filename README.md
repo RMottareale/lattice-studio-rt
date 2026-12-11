@@ -13,7 +13,7 @@ The user manual (`manual.pdf`, in the download) describes every step, the recomm
 
 ## How to use
 
-Lattice Studio RT is used offline. Download the zip from Zenodo (<https://doi.org/10.5281/zenodo.25048476>), unzip it anywhere on the computer and double-click `index.html`, `page1.html` or `page2.html`. No installation and no internet connection are needed. Keep all the files of the zip together: the *User manual* link of the pages opens `manual.pdf` from the same folder.
+Lattice Studio RT is used offline. Download the zip from Zenodo (<https://doi.org/10.5281/zenodo.25048475>), unzip it anywhere on the computer and double-click `index.html`, `page1.html` or `page2.html`. No installation and no internet connection are needed. Keep all the files of the zip together: the *User manual* link of the pages opens `manual.pdf` from the same folder.
 
 This repository holds the presentation page of <https://latticestudiort.org> and the project information; the program itself is in the zip on Zenodo.
 
